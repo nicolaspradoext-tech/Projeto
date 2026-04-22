@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <title>Sistema MER - Equipamentos</title>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container">
+            <span class="navbar-brand">MER - Gestão de Manutenção</span>
+            <a href="/admin" class="btn btn-outline-light btn-sm">Acesso Admin</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card shadow">
+            <div class="card-body">
+                <h2 class="card-title">Equipamentos Cadastrados</h2>
+                <table class="table table-hover mt-3">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Patrimônio</th>
+                            <th>Marca/Modelo</th>
+                            <th>Local</th>
+                            <th>Situação</th>
+                            <th>Última Preventiva</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for eq in equipamentos %}
+                        <tr>
+                            <td>{{ eq.patrimonio }}</td>
+                            <td>{{ eq.marca_modelo }}</td>
+                            <td>{{ eq.local.predio }}</td>
+                            <td><span class="badge {% if eq.situacao == 'Ativo' %}bg-success{% else %}bg-warning{% endif %}">
+                                {{ eq.situacao }}</span></td>
+                            <td>{{ eq.ultima_preventiva|date:"d/m/Y" }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

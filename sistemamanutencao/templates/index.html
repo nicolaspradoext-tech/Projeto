@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Manutenção</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Barra de Navegação -->
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="#">🔧 Gestão de Manutenção</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <!-- Título e Botão de Adicionar -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2>Ordens de Serviço</h2>
+                <button class="btn btn-primary">+ Nova Ordem</button>
+            </div>
+
+            <!-- Tabela de Exemplo -->
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <table class="table table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Equipamento</th>
+                                <th>Data</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ar Condicionado</td>
+                                <td>21/04/2026</td>
+                                <td><span class="badge bg-warning text-dark">Pendente</span></td>
+                                <td><button class="btn btn-sm btn-outline-secondary">Editar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
+
